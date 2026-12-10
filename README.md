@@ -45,8 +45,8 @@
 
 ## Output:
 
-### Name:
-### Register Number:
+### Name:s.nithish kumar
+### Register Number:26016990
 
 ## Result: 
 ### Thus the simulation on the Preprocessing in additive manufacturing is completed.
